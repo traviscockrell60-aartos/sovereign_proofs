@@ -1,0 +1,1 @@
+theorem false_thm (n : Nat) : n = n + 1 := by omega

@@ -1,0 +1,10 @@
+name = "sovereign_proofs"
+version = "0.1.0"
+defaultTargets = ["sovereign_proofs"]
+
+[[lean_lib]]
+name = "SovereignProofs"
+
+[[lean_exe]]
+name = "sovereign_proofs"
+root = "Main"
